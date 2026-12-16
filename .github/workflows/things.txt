@@ -1,0 +1,6 @@
+on: tells the whe the pipeline will run
+push :  push code to the git hub
+branches: on which branche trigger it 
+branches [main] so it trigger the main folder
+
+jobs: tells the how much jobs will do when the pipeline run
